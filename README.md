@@ -1,13 +1,24 @@
 # Навыки Vanessa Automation
 
-Навыки и правила для сценариев Gherkin ([Vanessa Automation](https://github.com/vanessa-opensource/vanessa-automation)).
+Навык помогает писать сценарии [Vanessa Automation](https://github.com/Pr-Mex/vanessa-automation) на Gherkin, подбирать шаги из проекта и настраивать запуск.
 
-| | Cursor | GitHub Copilot | Claude Code |
-| --- | --- | --- | --- |
-| навык | `.cursor/skills/vanessa-automation` | `.github/skills/vanessa-automation` | `.claude/skills/vanessa-automation` |
-| правила | `.cursor/rules/*.mdc` | `.github/instructions/*.instructions.md` | `.claude/rules/*.md` |
+## Установка
 
-Скопируй каталоги `skills/` и `rules/` по таблице выше.
+Запустите команду в корне проекта и выберите агентов.
+
+```sh
+npx skills add yellow-hammer/skills-vanessa-automation
+```
+
+Для [Skills CLI](https://github.com/vercel-labs/skills) нужны Git и Node.js 22.20 или новее. Cursor и Codex используют одну папку `.agents/skills/`. При выборе Claude Code утилита по умолчанию создаёт в `.claude/skills/` символические ссылки на оригиналы.
+
+## Что входит в набор
+
+Навыки описывают порядок работы над задачей. [Правила](rules/) задают требования к изменениям в файлах с подходящей маской. Для их применения вызывать навык не требуется. Skills CLI устанавливает только навыки.
+
+| Навык | Для каких задач | Правила |
+| --- | --- | --- |
+| [vanessa-automation](skills/vanessa-automation/SKILL.md) | Подбор шагов Gherkin, настройка TestClient и проверка результата прогона | [Сценарии](rules/va-features.mdc), [Профиль VAParams](rules/va-run.mdc) |
 
 ## Лицензия
 
