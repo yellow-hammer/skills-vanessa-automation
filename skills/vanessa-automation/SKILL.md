@@ -1,6 +1,6 @@
 ---
 name: vanessa-automation
-description: "Пишет и запускает сценарии Vanessa Automation для 1С. Применяй при работе с Gherkin в .feature, шагами TestClient, проверкой печатных форм, настройками tools/VAParams*.json и диагностикой запуска vrunner test vanessa. Исключи сценарии OneScript на 1bdd."
+description: "Пишет и запускает сценарии Vanessa Automation для 1С. Применяй при работе с Gherkin в .feature, шагами TestClient, проверкой печатных форм, профилями VAParams*.json и vanessaConf.json и диагностикой запуска vrunner test vanessa. Исключи сценарии OneScript на 1bdd."
 ---
 
 # Vanessa Automation
@@ -50,7 +50,9 @@ description: "Пишет и запускает сценарии Vanessa Automati
 
 ## Запуск
 
-Определи версию vanessa-runner. Подставь путь к обработке проекта, например `oscript_modules/vanessa-automation-single/vanessa-automation-single.epf`, и передай профиль в `--vanessasettings`. Файл `vb-params.json` из Vanessa-ADD может относиться к другой обработке.
+Определи версию vanessa-runner. Найди профиль по значению `--vanessasettings` в команде или настройках запуска. Это может быть `tools/VAParams.json`, профиль в другом каталоге или `vanessaConf.json`.
+
+Проверь путь к обработке проекта, например `oscript_modules/vanessa-automation-single/vanessa-automation-single.epf`. По умолчанию может запускаться `bddRunner.epf` из Vanessa-ADD со своим `vb-params.json`.
 
 | Версия | Команда | Путь к обработке | Путь к фиче или каталогу |
 | --- | --- | --- | --- |
